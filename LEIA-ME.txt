@@ -1,0 +1,31 @@
+BAGACEIRA ESTELAR — PACOTE PWA
+
+Este pacote foi preparado a partir do arquivo Bagaceira Estelar 5.html.
+
+PUBLICAR NO GITHUB PAGES
+1. Crie um repositório no GitHub (por exemplo: bagaceira-estelar).
+2. Envie o CONTEÚDO desta pasta para a raiz do repositório:
+   index.html
+   manifest.json
+   service-worker.js
+   icons/ (pasta completa)
+3. No repositório, abra Settings > Pages.
+4. Em Build and deployment, escolha Deploy from a branch.
+5. Selecione a branch main e a pasta /(root), depois Save.
+6. Aguarde o GitHub Pages publicar e abra o endereço HTTPS apresentado pelo GitHub.
+
+IMPORTANTE
+- Não renomeie os arquivos nem mova a pasta icons.
+- O jogo deve ser servido por HTTPS para o PWA funcionar (GitHub Pages fornece HTTPS).
+- No iPhone, abra o link no Safari e use Compartilhar > Adicionar à Tela de Início.
+- No Android, abra o link no Chrome e use Instalar app / Adicionar à tela inicial.
+- O primeiro acesso precisa estar online para baixar os arquivos do jogo. Depois, o cache pode permitir abrir o app offline.
+- O progresso do jogo continua salvo localmente em cada aparelho/navegador; não é sincronizado entre jogadores.
+
+VALIDAÇÃO REALIZADA NESTE PACOTE
+- JSON do manifesto validado.
+- Sintaxe dos scripts do jogo validada com Node.js.
+- Sintaxe do service worker validada com Node.js.
+- Arquivos e ícones servidos com sucesso em teste HTTP local.
+
+A validação acima não substitui testes em aparelhos físicos iPhone e Android nem garante comportamento idêntico em todos os navegadores.
